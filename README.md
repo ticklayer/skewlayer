@@ -1,5 +1,9 @@
 # SkewLayer — Zero-Auth Remote MCP & Dual-Format Prediction Market Terminal
 
+[![SkewLayer MCP server](https://glama.ai/mcp/servers/ticklayer/skewlayer/badge)](https://glama.ai/mcp/servers/ticklayer/skewlayer)
+
+Browse tools, inspect the quality score, or test SkewLayer online with MCP Inspector on its [Glama MCP Server listing](https://glama.ai/mcp/servers/ticklayer/skewlayer).
+
 **Live Terminal:** [https://skewlayer.com](https://skewlayer.com) · **Remote MCP:** `https://skewlayer.com/mcp` · **Agent Index:** [llms.txt](https://skewlayer.com/llms.txt) · **Skill:** [skill.md](https://skewlayer.com/skill.md)
 
 Real-time cross-venue prediction market arbitrage across **Kalshi**, **Polymarket**, and **Opinion** — computing exact parabolic fee-adjusted taker & maker-taker spreads, `$100/$1k/$10k/$25k` L2 depth clips, multi-outcome Dutch books, lead-lag stale quotes, empirical Brier calibration, and Settlement Trap clause audits across **4,500+ routes** in sub-50ms from the Cloudflare edge.
