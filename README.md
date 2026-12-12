@@ -1,5 +1,7 @@
 # SkewLayer — Zero-Auth Remote MCP & Dual-Format Prediction Market Terminal
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ticklayer-skewlayer-b6d1f11e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ticklayer-skewlayer-b6d1f11e)
+
 [![SkewLayer MCP server](https://glama.ai/mcp/servers/ticklayer/skewlayer/badge)](https://glama.ai/mcp/servers/ticklayer/skewlayer)
 
 Browse tools, inspect the quality score, or test SkewLayer online with MCP Inspector on its [Glama MCP Server listing](https://glama.ai/mcp/servers/ticklayer/skewlayer).
